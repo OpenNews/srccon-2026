@@ -509,21 +509,6 @@
     "notepad": "https://docs.google.com/document/d/1tCydgNVJVNUwuVI4Ak2GLN1oCk7nv-rPWnHAsYi-yQc/edit?usp=drive_link"
   },
   {
-    "id": "how-investigated-ethnic-cleansing",
-    "title": "Lessons from the front lines: Adapting best practices from conflict reporting for US journalism",
-    "description": "When journalists say it's \"hard to report on Sudan,\" it can sometimes sound like an excuse not to engage. Granted, the obstacles are real: unreliable geospatial data, journalists in exile, communications blackouts, a media landscape fractured by information warfare, and access to the country controlled by the Sudanese Armed Forces — the same government we found responsible for the ethnic cleansing of non-Arab farming communities. \n\nOur investigation mapped survivor testimony and reconstructed a massacre from one of the war's key battles. To get there, we used whatever tools we could find and adapt: Telegram, TikTok, a patchwork of geospatial databases, and a lot of creative problem-solving. In this session, we'll walk through how we built that reporting infrastructure under severe constraints, and what other journalists working in similarly difficult environments might borrow or build on.",
-    "facilitators": "Monica Camacho, Idris Mohammed",
-    "time": "11:15-12:30pm",
-    "day": "Thursday",
-    "timeblock": "thursday-am-2",
-    "room": "Ski-U-Mah",
-    "everyone": "",
-    "social": "",
-    "break": "",
-    "transcription": "",
-    "notepad": "https://docs.google.com/document/d/14DlCSZcwaH7d_wogpfgUT91G7RQej4BrX5YBiQozCMA/edit?usp=drive_link"
-  },
-  {
     "id": "protecting-devices-prying-eyes",
     "title": "\"I don't believe that this is encrypted so I think we're OK\": Protecting your devices and your data from prying eyes",
     "description": "It's only half over and already 2026 has been a wild ride. From Operation Metro Surge right here in Minneapolis to a raid seeking reporting materials in D.C., we have all the proof we need that the data and information we work with as journalists needs protecting, and it needs protecting now.\n\nIf you find that taking steps toward digital security is hard to schedule in your busy life, this session is for you. Join us to make sure you are prepared to meet the moment (even if that moment is a trip overseas this year! We can still dream). We will take a deeper look at the ways in which digital safeguards can be implemented to protect against government interference, and together we will identify pressing digital security concerns that need prioritizing. By the end of this session, you will have implemented device settings, communication protocols, and/or changes to your digital profile that will help keep you safe.",
@@ -552,21 +537,6 @@
     "break": "",
     "transcription": "",
     "notepad": "https://docs.google.com/document/d/1mX0d5DoZ7ItpdOSc6tQKf0fPHTidauCUAHZ067DxmN0/edit?usp=drive_link"
-  },
-  {
-    "id": "designing-tools-journalists-actually-use",
-    "title": "Designing tools journalists actually use",
-    "description": "Journalists complain about and build tools all the time, but are we designing them with real newsroom constraints or user interest in mind? \n\nWe build: \n* Databases and dashboards that aren't updated \n* Databases of names of journalists. Does anyone use them? \n* AI tools no one trusts \n* Tools that are replications of what's already been done \n\nThis interactive session will examine how tools get built and how do we get people to adopt them? When should we not build?",
-    "facilitators": "Monica Williams",
-    "time": "11:15am-12:30pm",
-    "day": "Thursday",
-    "timeblock": "thursday-am-2",
-    "room": "Thomas Swain",
-    "everyone": "",
-    "social": "",
-    "break": "",
-    "transcription": "",
-    "notepad": "https://docs.google.com/document/d/1QgfW5AlT1wy0scY1FCxkUre45lc-aR0Sg3Hb217gTjQ/edit?usp=drive_link"
   },
   {
     "id": "how-build-successful-co-op",
@@ -632,7 +602,7 @@
     "id": "secure-whistleblowing-system",
     "title": "How we remade a secure whistleblowing system to support remote work and protect you from malware",
     "description": "SecureDrop is a whistleblowing system designed to help journalists and high-risk sources communicate while protecting the anonymity of sources and the confidentiality of their messages. It has been used by news organizations globally for over a decade as a key tool for investigative reporting. Our presentation will cover how recent changes we\u2019ve made will make it easier and safer to work with leaks and sources, collaborate with your team on investigations, and use SecureDrop more easily when working remotely. \n\nSecureDrop gives newsrooms a safe and secure way to receive leaks from sources, but historically did not solve the problem of how to safely work with leaked files after they'd been received. Reviewing submissions has also been slow and labour-intensive for journalists. We've built a new system for journalists, SecureDrop Workstation, that makes it faster and safer to review submissions. Pilot users have already reported review time going from several hours to minutes. It also makes it safer to work with the documents you receive while protecting you from malware.",
-    "facilitators": "Kevin O'Gorman,Davis Erin Anderson",
+    "facilitators": "Kevin O'Gorman, Davis Erin Anderson",
     "time": "2-3:15pm",
     "day": "Thursday",
     "timeblock": "thursday-pm-1",
@@ -644,10 +614,10 @@
     "notepad": "https://docs.google.com/document/d/1mGG_UvpQ4Oo9bnNyHm6AXqwyfkPDAyJw5YbBfz8aWSA/edit?usp=drive_link"
   },
   {
-    "id": "community-skunk-works-ai-beyond",
-    "title": "Community skunk works (AI beyond capitalism)",
-    "description": "What happens when communities, not venture capital, experiment with AI to create tools for themselves?  Many communities have experts who want to volunteer their time and experience for the betterment of their neighbors.  Let's figure out how those people can use LLMs to create tools that honor accountability and create public good. \n\nJoin this session to help develop a set of guidelines and recipes that can be brought to physical communities to make it easy for them to turn needs and ideas into real initiatives through code, documentation, processes, and even new organizations.",
-    "facilitators": "Dan Schultz",
+    "id": "how-investigated-ethnic-cleansing",
+    "title": "Lessons from the front lines: Adapting best practices from conflict reporting for US journalism",
+    "description": "When journalists say it's \"hard to report on Sudan,\" it can sometimes sound like an excuse not to engage. Granted, the obstacles are real: unreliable geospatial data, journalists in exile, communications blackouts, a media landscape fractured by information warfare, and access to the country controlled by the Sudanese Armed Forces — the same government we found responsible for the ethnic cleansing of non-Arab farming communities. \n\nOur investigation mapped survivor testimony and reconstructed a massacre from one of the war's key battles. To get there, we used whatever tools we could find and adapt: Telegram, TikTok, a patchwork of geospatial databases, and a lot of creative problem-solving. In this session, we'll walk through how we built that reporting infrastructure under severe constraints, and what other journalists working in similarly difficult environments might borrow or build on.",
+    "facilitators": "Monica Camacho, Idris Mohammed",
     "time": "2-3:15pm",
     "day": "Thursday",
     "timeblock": "thursday-pm-1",
@@ -656,7 +626,7 @@
     "social": "",
     "break": "",
     "transcription": "",
-    "notepad": "https://docs.google.com/document/d/1cgd0V9pKA14416fj_oGxkyXB-2SfZp94BPHFzU1BTo8/edit?usp=drive_link"
+    "notepad": "https://docs.google.com/document/d/14DlCSZcwaH7d_wogpfgUT91G7RQej4BrX5YBiQozCMA/edit?usp=drive_link"
   },
   {
     "id": "using-imperfect-data-newsletter-strategy",
@@ -717,6 +687,21 @@
     "break": "y",
     "transcription": "",
     "notepad": ""
+  },
+  {
+    "id": "community-skunk-works-ai-beyond",
+    "title": "Community skunk works (AI beyond capitalism)",
+    "description": "What happens when communities, not venture capital, experiment with AI to create tools for themselves?  Many communities have experts who want to volunteer their time and experience for the betterment of their neighbors.  Let's figure out how those people can use LLMs to create tools that honor accountability and create public good. \n\nJoin this session to help develop a set of guidelines and recipes that can be brought to physical communities to make it easy for them to turn needs and ideas into real initiatives through code, documentation, processes, and even new organizations.",
+    "facilitators": "Dan Schultz",
+    "time": "3:45-5pm",
+    "day": "Thursday",
+    "timeblock": "thursday-pm-2",
+    "room": "Memorial",
+    "everyone": "",
+    "social": "",
+    "break": "",
+    "transcription": "",
+    "notepad": "https://docs.google.com/document/d/1cgd0V9pKA14416fj_oGxkyXB-2SfZp94BPHFzU1BTo8/edit?usp=drive_link"
   },
   {
     "id": "putting-open-back-source",
